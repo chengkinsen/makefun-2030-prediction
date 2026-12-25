@@ -4,7 +4,7 @@
 [![Python](https://img.shields.io/badge/Python-3.x-blue.svg)](https://www.python.org/)
 [![make.fun entry](https://img.shields.io/badge/make.fun-entry-purple.svg)](https://make.fun)
 
-![make.fun](https://make.fun/badge/u-bryanphan-funniest-one-line-world-prediction-for-183889e0.svg) ![rank](https://make.fun/badge/u-bryanphan-funniest-one-line-world-prediction-for-183889e0/rank.svg) ![reward](https://make.fun/badge/u-bryanphan-funniest-one-line-world-prediction-for-183889e0/reward.svg)
+![make.fun](https://make.fun/badge/u-bryanphan-funniest-one-line-world-prediction-for-183889e0.svg) ![rank](https://make.fun/badge/u-bryanphan-funniest-one-line-world-prediction-for-183889e0/chengkinsen/makefun-2030-prediction/rank.svg) ![reward](https://make.fun/badge/u-bryanphan-funniest-one-line-world-prediction-for-183889e0/chengkinsen/makefun-2030-prediction/reward.svg)
 
 A make.fun entry predicting calendar AI in 2030.
 
